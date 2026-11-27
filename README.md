@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Solomon Agunwachukwu 👋
 
-<!--
-**solomonagunwachukwu-wq/solomonagunwachukwu-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Customer Support Professional | Technical Support | Web Technologies
 
-Here are some ideas to get you started:
+I'm a customer support professional with **4 years of experience** helping customers, resolving issues, and delivering positive customer experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also have a growing technical background in web technologies, with an interest in SaaS products, troubleshooting, and software support.
+
+I'm passionate about combining customer service skills with technical knowledge to help people get the most out of the products they use.
+
+## 🛠️ Technical Skills
+
+- HTML
+- CSS
+- JavaScript
+- Technical troubleshooting
+- Customer support
+- Problem-solving
+- Git and GitHub
+
+## 💼 Professional Strengths
+
+- 4 years of customer support experience
+- Clear written and verbal communication
+- Customer issue resolution
+- Working with diverse customers
+- Attention to detail
+- Adaptability and continuous learning
+
+## 🚀 Current Projects
+
+- Building a customer support ticket management application.
+- Exploring REST APIs and JSON.
+- Developing a customer support knowledge base.
+
+## 🎯 Current Goals
+
+- Improve my technical support capabilities.
+- Build practical SaaS-related projects.
+- Contribute to open-source projects.
+- Explore customer engagement and support technologies.
+
+## 📫 Contact
+
+- GitHub: [solomonagunwachukwu-wq](https://github.com/solomonagunwachukwu-wq)
+-
