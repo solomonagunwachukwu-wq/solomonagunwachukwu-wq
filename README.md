@@ -25,7 +25,7 @@ I'm passionate about combining customer service skills with technical knowledge 
 - Customer issue resolution
 - Working with diverse customers
 - Attention to detail
-- Adaptability and continuous learning
+- Adaptability and continuous learning.
 
 ## 🚀 Current Projects
 
